@@ -63,6 +63,16 @@ test('school finder filters by district and restores a shared school URL', async
 
 test('390px shows a result in the first viewport and applies drawer changes on confirmation', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
+    // Daily crawl dates and source warnings change the page height. Test this
+    // interaction with fresh, stable data; data-freshness.spec.ts covers warnings.
+    const base = makeCourse();
+    const course = makeCourse({
+        schedule: { ...base.schedule, startDate: '2099-09-01', endDate: '2099-09-30' },
+    });
+    await page.route('**/data/courses.json', (route) => route.fulfill({ json: {
+        lastUpdated: new Date().toISOString(), courses: [course],
+        stats: { total: 1, schools: 1, allowExternalStudents: 1, free: 1, canRegister: 1 },
+    } }));
     await page.goto('./');
 
     const firstTitle = page.locator('main article').first().getByRole('heading');
