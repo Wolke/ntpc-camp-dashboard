@@ -67,3 +67,10 @@ jobs:
           git add data/courses.json data/external-courses.json data/taipei-courses.json data/unindexed-activities.json
           git commit -m "🔄 自動更新課程資料 $(date -u '+%Y-%m-%d')"
           git push
+
+      - name: Push course data to kidscamps.xyz
+        env:
+          INGEST_TOKEN: ${{ secrets.INGEST_TOKEN }}
+          INGEST_URL: ${{ vars.INGEST_URL }}
+        run: node scripts/push-to-kidscamps.js data/courses.json
+        timeout-minutes: 10
