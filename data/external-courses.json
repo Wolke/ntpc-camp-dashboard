@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-17T09:07:26.991Z",
+  "lastUpdated": "2026-12-17T12:29:17.359Z",
   "sourceStatus": [
     {
       "type": "ntpc_camp",
       "name": "新北市寒暑假育樂營",
       "status": "updated",
-      "lastUpdated": "2026-12-17T09:05:12.145Z",
+      "lastUpdated": "2026-12-17T12:27:27.270Z",
       "courseCount": 31
     },
     {
       "type": "ntpc_school_activity",
       "name": "新北市逐校公開活動",
       "status": "updated",
-      "lastUpdated": "2026-12-17T09:07:26.175Z",
-      "courseCount": 1947
+      "lastUpdated": "2026-12-17T12:29:16.583Z",
+      "courseCount": 1948
     },
     {
       "type": "taipei_holiday",
@@ -7139,7 +7139,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 2,
+        "enrolled": 3,
         "planned": 12,
         "actual": 0,
         "isLottery": true
@@ -7167,7 +7167,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$900",
         "eligibility": "3,4,5,6,外校學生",
-        "quota": "報名人數: 2 預計錄取: 12 實際錄取: 0",
+        "quota": "報名人數: 3 預計錄取: 12 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -35883,7 +35883,7 @@
         ]
       },
       "quota": {
-        "enrolled": 26,
+        "enrolled": 30,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -35911,7 +35911,7 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 26 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 30 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -35961,7 +35961,7 @@
         ]
       },
       "quota": {
-        "enrolled": 39,
+        "enrolled": 44,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -35989,7 +35989,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:30\n週二 08:30~16:30\n週三 09:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 39 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 44 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -36039,7 +36039,7 @@
         ]
       },
       "quota": {
-        "enrolled": 31,
+        "enrolled": 36,
         "planned": 33,
         "actual": 0,
         "isLottery": true
@@ -36067,7 +36067,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:00\n週二 08:30~16:00\n週三 08:30~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 31 預計錄取: 33 實際錄取: 0",
+        "quota": "報名人數: 36 預計錄取: 33 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -36117,7 +36117,7 @@
         ]
       },
       "quota": {
-        "enrolled": 14,
+        "enrolled": 18,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -36145,7 +36145,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 09:00~12:00\n週二 08:30~16:30\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 14 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 18 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -36195,7 +36195,7 @@
         ]
       },
       "quota": {
-        "enrolled": 5,
+        "enrolled": 7,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -36224,7 +36224,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 09:00~12:00\n週二 08:30~16:30\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 5 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 7 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -36274,7 +36274,7 @@
         ]
       },
       "quota": {
-        "enrolled": 5,
+        "enrolled": 6,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -36303,7 +36303,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 09:00~12:00\n週二 08:30~16:30\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 5 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 6 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -36432,7 +36432,7 @@
         ]
       },
       "quota": {
-        "enrolled": 29,
+        "enrolled": 35,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -36461,7 +36461,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 08:30~16:30\n週二 08:30~16:30\n週三 09:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 29 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 35 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -39260,7 +39260,7 @@
         ]
       },
       "quota": {
-        "enrolled": 7,
+        "enrolled": 9,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -39289,7 +39289,7 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 7 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 9 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/17 09:00 至 12/31 12:00 公告期間 01/05 09:00 至 01/22 15:00"
       }
@@ -44663,20 +44663,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 6,
+        "enrolled": 1,
         "planned": 6,
-        "actual": 0,
+        "actual": 5,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -44692,8 +44692,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3430",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 6 預計錄取: 6 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 1 預計錄取: 6 實際錄取: 5",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -44744,20 +44744,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 0,
         "planned": 12,
         "actual": 0,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -44773,8 +44773,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$2060",
         "eligibility": "3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 0 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -44829,20 +44829,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 3,
         "planned": 12,
-        "actual": 0,
+        "actual": 9,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -44858,8 +44858,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$2260",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 3 預計錄取: 12 實際錄取: 9",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -44914,20 +44914,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 5,
         "planned": 12,
-        "actual": 0,
+        "actual": 7,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -44943,8 +44943,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$2560",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 5 預計錄取: 12 實際錄取: 7",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -44999,20 +44999,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45028,8 +45028,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45084,20 +45084,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45113,8 +45113,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45169,20 +45169,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 1,
         "planned": 12,
-        "actual": 0,
+        "actual": 11,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45198,8 +45198,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$2260",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 1 預計錄取: 12 實際錄取: 11",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45254,20 +45254,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45283,8 +45283,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45339,20 +45339,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45368,8 +45368,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3660",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45424,20 +45424,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45453,8 +45453,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3660",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45516,13 +45516,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45539,7 +45539,7 @@
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45594,20 +45594,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 0,
         "planned": 12,
         "actual": 0,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45623,8 +45623,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 0 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45686,13 +45686,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45709,7 +45709,7 @@
         "fee": "$2660",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45764,20 +45764,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 6,
         "planned": 12,
-        "actual": 0,
+        "actual": 6,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45793,8 +45793,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$3560",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 6 預計錄取: 12 實際錄取: 6",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45849,20 +45849,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 6,
         "planned": 12,
-        "actual": 0,
+        "actual": 6,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45878,8 +45878,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3430",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 6 預計錄取: 12 實際錄取: 6",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -45930,20 +45930,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 4,
         "planned": 12,
-        "actual": 0,
+        "actual": 8,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -45959,8 +45959,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2060",
         "eligibility": "3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 4 預計錄取: 12 實際錄取: 8",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46015,20 +46015,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 0,
         "planned": 12,
         "actual": 0,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46044,8 +46044,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2260",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 0 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46100,20 +46100,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 1,
         "planned": 12,
-        "actual": 0,
+        "actual": 11,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46129,8 +46129,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 1 預計錄取: 12 實際錄取: 11",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46185,20 +46185,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 24,
+        "enrolled": 3,
         "planned": 24,
-        "actual": 0,
+        "actual": 21,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46214,8 +46214,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2410",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 24 預計錄取: 24 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 3 預計錄取: 24 實際錄取: 21",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46270,20 +46270,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46299,8 +46299,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2560",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46355,20 +46355,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46384,8 +46384,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46440,20 +46440,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 1,
         "planned": 12,
-        "actual": 0,
+        "actual": 11,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46469,8 +46469,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2860",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 1 預計錄取: 12 實際錄取: 11",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46525,20 +46525,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 9,
         "planned": 12,
-        "actual": 0,
+        "actual": 3,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46554,8 +46554,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 9 預計錄取: 12 實際錄取: 3",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46610,20 +46610,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 0,
         "planned": 12,
         "actual": 0,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46639,8 +46639,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3260",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 0 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46695,20 +46695,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46724,8 +46724,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46783,13 +46783,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46806,7 +46806,7 @@
         "fee": "$3060",
         "eligibility": "3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46861,20 +46861,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 5,
         "planned": 12,
-        "actual": 0,
+        "actual": 7,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46890,8 +46890,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3560",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 5 預計錄取: 12 實際錄取: 7",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -46946,20 +46946,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -46975,8 +46975,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47031,20 +47031,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47060,8 +47060,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2460",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47108,20 +47108,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 10,
+        "enrolled": 9,
         "planned": 10,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47137,8 +47137,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$2160",
         "eligibility": "5,6,外校學生",
-        "quota": "報名人數: 10 預計錄取: 10 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 9 預計錄取: 10 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47193,20 +47193,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 90,
+        "enrolled": 53,
         "planned": 90,
-        "actual": 0,
+        "actual": 37,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47221,8 +47221,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 12:00~13:30\n週二 12:00~13:30\n週三 12:00~13:30\n週四 12:00~13:30\n週五 12:00~13:30",
         "fee": "$2175",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 90 預計錄取: 90 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 53 預計錄取: 90 實際錄取: 37",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47277,20 +47277,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47306,8 +47306,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$3430",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47358,20 +47358,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47387,8 +47387,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2060",
         "eligibility": "3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47443,20 +47443,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 5,
         "planned": 12,
-        "actual": 0,
+        "actual": 7,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47472,8 +47472,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2260",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 5 預計錄取: 12 實際錄取: 7",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47528,20 +47528,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 6,
         "planned": 12,
-        "actual": 0,
+        "actual": 6,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47557,8 +47557,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2160",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 6 預計錄取: 12 實際錄取: 6",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47613,20 +47613,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 9,
         "planned": 12,
-        "actual": 0,
+        "actual": 3,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47642,8 +47642,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 9 預計錄取: 12 實際錄取: 3",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47698,20 +47698,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 9,
         "planned": 12,
-        "actual": 0,
+        "actual": 3,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47727,8 +47727,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 9 預計錄取: 12 實際錄取: 3",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47783,20 +47783,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47812,8 +47812,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47868,20 +47868,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47897,8 +47897,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2860",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -47953,20 +47953,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -47982,8 +47982,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2560",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48038,20 +48038,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48067,8 +48067,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48123,20 +48123,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48152,8 +48152,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$2560",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48215,13 +48215,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48238,7 +48238,7 @@
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48300,13 +48300,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48323,7 +48323,7 @@
         "fee": "$4840",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48378,20 +48378,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 7,
         "planned": 12,
-        "actual": 0,
+        "actual": 5,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48407,8 +48407,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$3360",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 7 預計錄取: 12 實際錄取: 5",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48459,20 +48459,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48488,8 +48488,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$3060",
         "eligibility": "3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48544,20 +48544,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 6,
         "planned": 12,
-        "actual": 0,
+        "actual": 6,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48573,8 +48573,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$3560",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 6 預計錄取: 12 實際錄取: 6",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48629,20 +48629,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 6,
         "planned": 12,
-        "actual": 0,
+        "actual": 6,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48658,8 +48658,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:30\n週二 13:30~15:30\n週三 13:30~15:30\n週四 13:30~15:30\n週五 13:30~15:30",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 6 預計錄取: 12 實際錄取: 6",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48713,13 +48713,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48736,7 +48736,7 @@
         "fee": "$2460",
         "eligibility": "5,6,外校學生",
         "quota": "報名人數: 10 預計錄取: 10 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48791,20 +48791,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 6,
+        "enrolled": 0,
         "planned": 6,
         "actual": 0,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48820,8 +48820,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$3430",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 6 預計錄取: 6 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 0 預計錄取: 6 實際錄取: 0",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48876,20 +48876,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48905,8 +48905,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$2060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -48961,20 +48961,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -48990,8 +48990,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$2060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49046,20 +49046,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 5,
         "planned": 12,
-        "actual": 0,
+        "actual": 7,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49075,8 +49075,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$2160",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 5 預計錄取: 12 實際錄取: 7",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49136,13 +49136,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49158,7 +49158,7 @@
         "fee": "$2560",
         "eligibility": "2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49220,13 +49220,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49243,7 +49243,7 @@
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49298,20 +49298,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49327,8 +49327,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49390,13 +49390,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49413,7 +49413,7 @@
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49468,20 +49468,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 8,
         "planned": 12,
-        "actual": 0,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49497,8 +49497,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 8 預計錄取: 12 實際錄取: 4",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49560,13 +49560,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49583,7 +49583,7 @@
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49641,13 +49641,13 @@
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49664,7 +49664,7 @@
         "fee": "$2960",
         "eligibility": "3,4,5,6,外校學生",
         "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49719,20 +49719,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 0,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49748,8 +49748,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$3560",
         "eligibility": "大班,1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49804,20 +49804,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 11,
         "planned": 12,
-        "actual": 0,
+        "actual": 1,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49833,8 +49833,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
@@ -49889,20 +49889,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 12,
+        "enrolled": 3,
         "planned": 12,
-        "actual": 0,
+        "actual": 9,
         "isLottery": false
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
         "startTime": "2026-12-17T18:30:00+08:00",
         "endTime": "2026-12-19T00:00:00+08:00",
         "lotteryTime": null,
         "isLottery": false,
-        "status": "尚未開放"
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014744&actmang_no=00129&week_filter=all&filter_mycourse=false",
@@ -49918,8 +49918,8 @@
         "schedule": "116/01/21 至 116/02/03\n週一 15:30~17:30\n週二 15:30~17:30\n週三 15:30~17:30\n週四 15:30~17:30\n週五 15:30~17:30",
         "fee": "$3060",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
-        "status": "我要報名",
+        "quota": "報名人數: 3 預計錄取: 12 實際錄取: 9",
+        "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
     },
