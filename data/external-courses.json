@@ -1,18 +1,18 @@
 {
-  "lastUpdated": "2026-12-17T12:29:17.359Z",
+  "lastUpdated": "2026-12-17T12:34:28.696Z",
   "sourceStatus": [
     {
       "type": "ntpc_camp",
       "name": "新北市寒暑假育樂營",
       "status": "updated",
-      "lastUpdated": "2026-12-17T12:27:27.270Z",
+      "lastUpdated": "2026-12-17T12:32:16.845Z",
       "courseCount": 31
     },
     {
       "type": "ntpc_school_activity",
       "name": "新北市逐校公開活動",
       "status": "updated",
-      "lastUpdated": "2026-12-17T12:29:16.583Z",
+      "lastUpdated": "2026-12-17T12:34:27.728Z",
       "courseCount": 1948
     },
     {
@@ -36039,7 +36039,7 @@
         ]
       },
       "quota": {
-        "enrolled": 36,
+        "enrolled": 37,
         "planned": 33,
         "actual": 0,
         "isLottery": true
@@ -36067,7 +36067,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:00\n週二 08:30~16:00\n週三 08:30~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 36 預計錄取: 33 實際錄取: 0",
+        "quota": "報名人數: 37 預計錄取: 33 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -46695,9 +46695,9 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 11,
+        "enrolled": 10,
         "planned": 12,
-        "actual": 1,
+        "actual": 2,
         "isLottery": false
       },
       "registration": {
@@ -46724,7 +46724,7 @@
         "schedule": "116/01/21 至 116/02/03\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$3260",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 11 預計錄取: 12 實際錄取: 1",
+        "quota": "報名人數: 10 預計錄取: 12 實際錄取: 2",
         "status": "報名中",
         "activityRegistration": "報名期間 12/17 18:30 至 12/19 00:00"
       }
