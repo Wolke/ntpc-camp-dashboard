@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-19T03:15:29.482Z",
+  "lastUpdated": "2026-12-20T02:58:35.358Z",
   "sourceStatus": [
     {
       "type": "ntpc_camp",
       "name": "新北市寒暑假育樂營",
       "status": "updated",
-      "lastUpdated": "2026-12-19T03:13:34.816Z",
+      "lastUpdated": "2026-12-20T02:56:37.157Z",
       "courseCount": 1
     },
     {
       "type": "ntpc_school_activity",
       "name": "新北市逐校公開活動",
       "status": "updated",
-      "lastUpdated": "2026-12-19T03:15:28.816Z",
-      "courseCount": 2092
+      "lastUpdated": "2026-12-20T02:58:33.959Z",
+      "courseCount": 2020
     },
     {
       "type": "taipei_holiday",
@@ -24,7 +24,7 @@
     }
   ],
   "description": "開放外校學生報名的課程",
-  "total": 585,
+  "total": 621,
   "courses": [
     {
       "source": {
@@ -1205,9 +1205,9 @@
         ]
       },
       "quota": {
-        "enrolled": 24,
+        "enrolled": 21,
         "planned": 25,
-        "actual": 1,
+        "actual": 4,
         "isLottery": false
       },
       "registration": {
@@ -1233,7 +1233,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,9,高一,外校學生- 限制本縣市學生",
-        "quota": "報名人數: 24 預計錄取: 25 實際錄取: 1",
+        "quota": "報名人數: 21 預計錄取: 25 實際錄取: 4",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 09:00 至 01/13 12:00"
       }
@@ -3266,7 +3266,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 17,
+        "enrolled": 20,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -3294,7 +3294,7 @@
         "schedule": "116/01/25 至 116/01/26\n週一 08:00~11:50\n週二 08:00~11:50",
         "fee": "免費",
         "eligibility": "6,7,8,外校學生",
-        "quota": "報名人數: 17 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/10 09:00 至 01/20 16:00 公告期間 01/21 12:00 至 01/24 22:00"
       }
@@ -5943,7 +5943,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 5,
+        "enrolled": 6,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -5971,7 +5971,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$1400",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 5 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 6 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -7105,7 +7105,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 3,
+        "enrolled": 4,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -7133,7 +7133,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$1350",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 3 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 4 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -17864,7 +17864,7 @@
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -17903,14 +17903,16 @@
           2,
           3,
           4,
-          5
+          5,
+          6
         ],
         "gradeNames": [
           "一年級",
           "二年級",
           "三年級",
           "四年級",
-          "五年級"
+          "五年級",
+          "六年級"
         ],
         "allowExternalStudents": true,
         "restrictions": []
@@ -17943,10 +17945,10 @@
       "_raw": {
         "schedule": "116/01/21 至 116/01/29\n週一 08:50~10:20\n週二 08:50~10:20\n週三 08:50~10:20\n週四 08:50~10:20\n週五 08:50~10:20",
         "fee": "$1780",
-        "eligibility": "1,2,3,4,5,外校學生",
+        "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18030,7 +18032,7 @@
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18110,7 +18112,7 @@
         "eligibility": "3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18194,7 +18196,7 @@
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18274,7 +18276,7 @@
         "eligibility": "1,2,3,4,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18358,7 +18360,7 @@
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18442,7 +18444,7 @@
         "eligibility": "1,2,3,4,5,6,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -18524,7 +18526,1757 @@
         "eligibility": "1,2,3,4,5,外校學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
-        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00"
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "010",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "動力機械社A班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "林昀叡",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "10:20"
+      },
+      "fee": {
+        "amount": 2160,
+        "isFree": false,
+        "description": "$2160"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~10:20\n週二 08:50~10:20\n週三 08:50~10:20\n週四 08:50~10:20\n週五 08:50~10:20",
+        "fee": "$2160",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "011",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "象棋初學A班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "游凱翔",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "10:20"
+      },
+      "fee": {
+        "amount": 1100,
+        "isFree": false,
+        "description": "$1100"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~10:20\n週二 08:50~10:20\n週三 08:50~10:20\n週四 08:50~10:20\n週五 08:50~10:20",
+        "fee": "$1100",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "012",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "跆拳道體適能A班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "教練：莊博欽教練團隊",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "10:20"
+      },
+      "fee": {
+        "amount": 1160,
+        "isFree": false,
+        "description": "$1160"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~10:20\n週二 08:50~10:20\n週三 08:50~10:20\n週四 08:50~10:20\n週五 08:50~10:20",
+        "fee": "$1160",
+        "eligibility": "大班,本校一年級新生,1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "013",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "黏土繽紛樂A班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "葉政均",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "10:20"
+      },
+      "fee": {
+        "amount": 1760,
+        "isFree": false,
+        "description": "$1760"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~10:20\n週二 08:50~10:20\n週三 08:50~10:20\n週四 08:50~10:20\n週五 08:50~10:20",
+        "fee": "$1760",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "014",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "羽球運動課B班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "何麗卿",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1200,
+        "isFree": false,
+        "description": "$1200"
+      },
+      "eligibility": {
+        "grades": [
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~11:00\n週二 08:50~11:00\n週三 08:50~11:00\n週四 08:50~11:00\n週五 08:50~11:00",
+        "fee": "$1200",
+        "eligibility": "4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "015",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "療癒羊毛氈C班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "張熒丹",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 2300,
+        "isFree": false,
+        "description": "$2300"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~12:00\n週二 08:50~12:00\n週三 08:50~12:00\n週四 08:50~12:00\n週五 08:50~12:00",
+        "fee": "$2300",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "016",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "我的夢想小店C班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "謝孟璇",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 3100,
+        "isFree": false,
+        "description": "$3100"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~12:00\n週二 08:50~12:00\n週三 08:50~12:00\n週四 08:50~12:00\n週五 08:50~12:00",
+        "fee": "$3100",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "017",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "K-POP流行舞蹈C班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "田雅君(甜甜老師)",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:50",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1600,
+        "isFree": false,
+        "description": "$1600"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 08:50~12:00\n週二 08:50~12:00\n週三 08:50~12:00\n週四 08:50~12:00\n週五 08:50~12:00",
+        "fee": "$1600",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "018",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "次元造物主：3D列印筆創客營D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "巴仕德老師教學團隊",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1660,
+        "isFree": false,
+        "description": "$1660"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1660",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "019",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "科技樂高機器人D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "許桓愷",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1780,
+        "isFree": false,
+        "description": "$1780"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1780",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "020",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "書法D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "黃健益",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1600,
+        "isFree": false,
+        "description": "$1600"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1600",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "021",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "籃球育樂營D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "陳啟煌",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 800,
+        "isFree": false,
+        "description": "$800"
+      },
+      "eligibility": {
+        "grades": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$800",
+        "eligibility": "3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "022",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "魔法駭客營： 破解欺騙大腦的奇幻秘密D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "巴仕德老師教學團隊",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1710,
+        "isFree": false,
+        "description": "$1710"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1710",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "023",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "史萊姆黏膠怪D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "葉政均",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 2320,
+        "isFree": false,
+        "description": "$2320"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$2320",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "024",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "打造你的Roblox麥塊世界D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "陳曉萱",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 2710,
+        "isFree": false,
+        "description": "$2710"
+      },
+      "eligibility": {
+        "grades": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$2710",
+        "eligibility": "2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "025",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "小魔豆立體捏塑D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "林秀鳳",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1700,
+        "isFree": false,
+        "description": "$1700"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1700",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "026",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "串珠興趣D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "陳儷文",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1160,
+        "isFree": false,
+        "description": "$1160"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1160",
+        "eligibility": "1,2,3,4,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "027",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "迷你積木玩具店創作營D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "呂華宸",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1800,
+        "isFree": false,
+        "description": "$1800"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1800",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "028",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "創意拼豆社D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "姚岱均",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 2460,
+        "isFree": false,
+        "description": "$2460"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$2460",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "029",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "圍棋初學D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "游凱翔",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 1260,
+        "isFree": false,
+        "description": "$1260"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$1260",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "schoolId": "014757",
+        "actId": "00087",
+        "courseId": "030",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "schoolName": "新北市三重區厚德國民小學",
+      "campName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "originalSchool": "新北市三重區厚德國民小學 - 新北市三重區厚德國民小學115學年度寒假育樂營",
+      "address": "厚德國民小學",
+      "category": "競速疊杯社D班",
+      "courseName": "新北市三重區厚德國民小學115學年度寒假育樂營",
+      "teacher": "林昀叡",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 2320,
+        "isFree": false,
+        "description": "$2320"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": true,
+        "startTime": "2026-12-21T20:00:00+08:00",
+        "endTime": "2026-12-22T20:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/29\n週一 10:30~12:00\n週二 10:30~12:00\n週三 10:30~12:00\n週四 10:30~12:00\n週五 10:30~12:00",
+        "fee": "$2320",
+        "eligibility": "1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00"
       }
     },
     {
@@ -36847,7 +38599,7 @@
         ]
       },
       "quota": {
-        "enrolled": 44,
+        "enrolled": 45,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -36875,7 +38627,7 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 44 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 45 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -36925,7 +38677,7 @@
         ]
       },
       "quota": {
-        "enrolled": 57,
+        "enrolled": 58,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -36953,7 +38705,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:30\n週二 08:30~16:30\n週三 09:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 57 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 58 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -37003,7 +38755,7 @@
         ]
       },
       "quota": {
-        "enrolled": 49,
+        "enrolled": 50,
         "planned": 33,
         "actual": 0,
         "isLottery": true
@@ -37031,7 +38783,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:00\n週二 08:30~16:00\n週三 08:30~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 49 預計錄取: 33 實際錄取: 0",
+        "quota": "報名人數: 50 預計錄取: 33 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -37159,7 +38911,7 @@
         ]
       },
       "quota": {
-        "enrolled": 11,
+        "enrolled": 10,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -37188,7 +38940,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 09:00~12:00\n週二 08:30~16:30\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 11 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 10 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -37396,7 +39148,7 @@
         ]
       },
       "quota": {
-        "enrolled": 50,
+        "enrolled": 52,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -37425,7 +39177,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 08:30~16:30\n週二 08:30~16:30\n週三 09:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 50 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 52 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -40963,6 +42715,1282 @@
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
         "activityRegistration": "報名期間 12/21 12:00 至 01/06 16:00 公告期間 01/07 12:00 至 01/14 12:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "001",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "小小烘焙王",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "許碧蓮",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1610,
+        "isFree": false,
+        "description": "$1610"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-001-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$1610",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "002",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "巧手DIY",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "溫妃玲",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1110,
+        "isFree": false,
+        "description": "$1110"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-002-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$1110",
+        "eligibility": "1,2,3,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "003",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "羽球",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "陳俊維 教師：陳姿華",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1510,
+        "isFree": false,
+        "description": "$1510"
+      },
+      "eligibility": {
+        "grades": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-003-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$1510",
+        "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "004",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "樂樂棒球",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "黃紹偉",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1140,
+        "isFree": false,
+        "description": "$1140"
+      },
+      "eligibility": {
+        "grades": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-004-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$1140",
+        "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "005",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "肢體舞蹈表演課",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "羅乙婷",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 860,
+        "isFree": false,
+        "description": "$860"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-005-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$860",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "006",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "JEGO這個籃球隊",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "何佳儒",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1430,
+        "isFree": false,
+        "description": "$1430"
+      },
+      "eligibility": {
+        "grades": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-006-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$1430",
+        "eligibility": "2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "007",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "立體拼豆超好玩",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "侯萱憶",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 860,
+        "isFree": false,
+        "description": "$860"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-007-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$860",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "008",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "頂尖魔術社",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "林昀叡/中華民國才藝教育推廣協會",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 860,
+        "isFree": false,
+        "description": "$860"
+      },
+      "eligibility": {
+        "grades": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-008-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$860",
+        "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "009",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "歡樂骨牌趣",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "葉政均/夢想才藝學院",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 860,
+        "isFree": false,
+        "description": "$860"
+      },
+      "eligibility": {
+        "grades": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-009-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$860",
+        "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "010",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "樂高EV3戰隊",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "陳健源/澔學創客師資團隊",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 990,
+        "isFree": false,
+        "description": "$990"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-010-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$990",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "011",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "奇妙科學實驗室",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "林子堯/才藝夢工坊",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 860,
+        "isFree": false,
+        "description": "$860"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-011-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$860",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "012",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "STREAM 宇宙文明探索王",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "王靜宜/伊索教育",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 720,
+        "isFree": false,
+        "description": "$720"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-012-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$720",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "013",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "火山爆爆恐龍探險營",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "張弘宜/魔法奇基工作室",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 860,
+        "isFree": false,
+        "description": "$860"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$860",
+        "eligibility": "1,2,3,4,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "014",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "STEM電路礦石大冒險",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "蘇韋靜/拓思科學",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 1430,
+        "isFree": false,
+        "description": "$1430"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-014-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$1430",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "schoolId": "014770",
+        "actId": "00054",
+        "courseId": "015",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "campName": "115學年度溪洲國小寒假育樂營",
+      "originalSchool": "新北市板橋區溪洲國民小學 - 115學年度溪洲國小寒假育樂營",
+      "address": "金門街289號",
+      "category": "Pixel world遊戲設計",
+      "courseName": "115學年度溪洲國小寒假育樂營",
+      "teacher": "林晏茹/程老師團隊",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-27",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "11:00"
+      },
+      "fee": {
+        "amount": 900,
+        "isFree": false,
+        "description": "$900"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-22T09:00:00+08:00",
+        "endTime": "2026-12-28T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014770/uploadfile/act_register/public/file/00054-015-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/01/27\n週一 09:00~11:00\n週二 09:00~11:00\n週三 09:00~11:00\n週四 09:00~11:00\n週五 09:00~11:00",
+        "fee": "$900",
+        "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00"
       }
     },
     {

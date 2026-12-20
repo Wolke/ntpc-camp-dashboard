@@ -1,21 +1,21 @@
 {
-  "auditedAt": "2026-12-19T03:13:24.794Z",
+  "auditedAt": "2026-12-20T02:56:27.135Z",
   "summary": {
     "schoolsChecked": 348,
-    "publicActiveActivities": 145,
+    "publicActiveActivities": 143,
     "indexedActivities": 0,
-    "missingActivities": 145,
+    "missingActivities": 143,
     "missingSchools": 99,
-    "missingCourses": 2092,
-    "openMissingActivities": 32,
-    "upcomingMissingActivities": 97,
-    "externalMissingActivities": 62,
-    "externalMissingSchools": 54,
-    "externalMissingCourses": 585,
+    "missingCourses": 2020,
+    "openMissingActivities": 33,
+    "upcomingMissingActivities": 99,
+    "externalMissingActivities": 63,
+    "externalMissingSchools": 55,
+    "externalMissingCourses": 621,
     "failedSchools": 0,
     "failedActivities": 0,
-    "importedCourses": 2092,
-    "importedExternalCourses": 585,
+    "importedCourses": 2020,
+    "importedExternalCourses": 621,
     "failedCourseDetails": 0
   },
   "missingActivities": [
@@ -2587,15 +2587,15 @@
       "areaId": "12",
       "activityId": "00087",
       "activityName": "新北市三重區厚德國民小學115學年度寒假育樂營",
-      "courseCount": 9,
+      "courseCount": 30,
       "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/23 15:00",
+      "registrationSummary": "報名期間 12/21 20:00 至 12/22 20:00 公告及開放退選 12/23 15:00 至 12/24 20:00",
       "registrationStart": "2026-12-21T20:00:00+08:00",
       "registrationEnd": "2026-12-22T20:00:00+08:00",
       "registrationState": "upcoming",
       "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014757&actmang_no=00087&week_filter=all&filter_mycourse=false",
-      "parsedCourseCount": 9,
-      "externalCourseCount": 9,
+      "parsedCourseCount": 30,
+      "externalCourseCount": 30,
       "allowExternalStudents": true,
       "externalCourses": [
         {
@@ -2611,7 +2611,7 @@
           "activityId": "00087",
           "courseId": "002",
           "courseName": "科技樂高機器人A班",
-          "eligibility": "1,2,3,4,5,外校學生",
+          "eligibility": "1,2,3,4,5,6,外校學生",
           "allowExternalStudents": true
         },
         {
@@ -2668,6 +2668,174 @@
           "courseId": "009",
           "courseName": "花式骨牌A班",
           "eligibility": "1,2,3,4,5,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "010",
+          "courseName": "動力機械社A班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "011",
+          "courseName": "象棋初學A班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "012",
+          "courseName": "跆拳道體適能A班",
+          "eligibility": "大班,本校一年級新生,1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "013",
+          "courseName": "黏土繽紛樂A班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "014",
+          "courseName": "羽球運動課B班",
+          "eligibility": "4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "015",
+          "courseName": "療癒羊毛氈C班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "016",
+          "courseName": "我的夢想小店C班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "017",
+          "courseName": "K-POP流行舞蹈C班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "018",
+          "courseName": "次元造物主：3D列印筆創客營D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "019",
+          "courseName": "科技樂高機器人D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "020",
+          "courseName": "書法D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "021",
+          "courseName": "籃球育樂營D班",
+          "eligibility": "3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "022",
+          "courseName": "魔法駭客營： 破解欺騙大腦的奇幻秘密D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "023",
+          "courseName": "史萊姆黏膠怪D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "024",
+          "courseName": "打造你的Roblox麥塊世界D班",
+          "eligibility": "2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "025",
+          "courseName": "小魔豆立體捏塑D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "026",
+          "courseName": "串珠興趣D班",
+          "eligibility": "1,2,3,4,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "027",
+          "courseName": "迷你積木玩具店創作營D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "028",
+          "courseName": "創意拼豆社D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "029",
+          "courseName": "圍棋初學D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014757",
+          "activityId": "00087",
+          "courseId": "030",
+          "courseName": "競速疊杯社D班",
+          "eligibility": "1,2,3,4,5,6,外校學生",
           "allowExternalStudents": true
         }
       ]
@@ -5866,6 +6034,145 @@
       "externalCourses": []
     },
     {
+      "schoolId": "014770",
+      "schoolName": "新北市板橋區溪洲國民小學",
+      "areaId": "25",
+      "activityId": "00054",
+      "activityName": "115學年度溪洲國小寒假育樂營",
+      "courseCount": 15,
+      "selectionSummary": "依課程抽籤",
+      "registrationSummary": "報名期間 12/22 09:00 至 12/28 12:00 公告期間 12/29 09:00 至 12/31 16:00",
+      "registrationStart": "2026-12-22T09:00:00+08:00",
+      "registrationEnd": "2026-12-28T12:00:00+08:00",
+      "registrationState": "upcoming",
+      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014770&actmang_no=00054&week_filter=all&filter_mycourse=false",
+      "parsedCourseCount": 15,
+      "externalCourseCount": 15,
+      "allowExternalStudents": true,
+      "externalCourses": [
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "001",
+          "courseName": "小小烘焙王",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "002",
+          "courseName": "巧手DIY",
+          "eligibility": "1,2,3,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "003",
+          "courseName": "羽球",
+          "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "004",
+          "courseName": "樂樂棒球",
+          "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "005",
+          "courseName": "肢體舞蹈表演課",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "006",
+          "courseName": "JEGO這個籃球隊",
+          "eligibility": "2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "007",
+          "courseName": "立體拼豆超好玩",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "008",
+          "courseName": "頂尖魔術社",
+          "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "009",
+          "courseName": "歡樂骨牌趣",
+          "eligibility": "3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "010",
+          "courseName": "樂高EV3戰隊",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "011",
+          "courseName": "奇妙科學實驗室",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "012",
+          "courseName": "STREAM 宇宙文明探索王",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "013",
+          "courseName": "火山爆爆恐龍探險營",
+          "eligibility": "1,2,3,4,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "014",
+          "courseName": "STEM電路礦石大冒險",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        },
+        {
+          "schoolId": "014770",
+          "activityId": "00054",
+          "courseId": "015",
+          "courseName": "Pixel world遊戲設計",
+          "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+          "allowExternalStudents": true
+        }
+      ]
+    },
+    {
       "schoolId": "011426",
       "schoolName": "新北市私立能仁家商",
       "areaId": "26",
@@ -6123,14 +6430,32 @@
       "schoolId": "014670",
       "schoolName": "新北市新店區大豐國民小學",
       "areaId": "26",
+      "activityId": "00352",
+      "activityName": "115學年度第2學期【週四】招生社團",
+      "courseCount": 6,
+      "selectionSummary": "依報名順序錄取",
+      "registrationSummary": "報名期間 12/19 09:00 至 12/22 12:00",
+      "registrationStart": "2026-12-19T09:00:00+08:00",
+      "registrationEnd": "2026-12-22T12:00:00+08:00",
+      "registrationState": "open",
+      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014670&actmang_no=00352&week_filter=all&filter_mycourse=false",
+      "parsedCourseCount": 6,
+      "externalCourseCount": 0,
+      "allowExternalStudents": false,
+      "externalCourses": []
+    },
+    {
+      "schoolId": "014670",
+      "schoolName": "新北市新店區大豐國民小學",
+      "areaId": "26",
       "activityId": "00351",
       "activityName": "115學年度第2學期【週五】招生社團",
       "courseCount": 5,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/12 09:00 至 12/16 12:00 公告及開放退選 12/18 07:00 至 12/19 23:00",
-      "registrationStart": "2026-12-12T09:00:00+08:00",
-      "registrationEnd": "2026-12-16T12:00:00+08:00",
-      "registrationState": "closed",
+      "selectionSummary": "依報名順序錄取",
+      "registrationSummary": "報名期間 12/20 09:00 至 12/22 12:00",
+      "registrationStart": "2026-12-20T09:00:00+08:00",
+      "registrationEnd": "2026-12-22T12:00:00+08:00",
+      "registrationState": "open",
       "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014670&actmang_no=00351&week_filter=all&filter_mycourse=false",
       "parsedCourseCount": 5,
       "externalCourseCount": 0,
@@ -6144,11 +6469,11 @@
       "activityId": "00355",
       "activityName": "115學年度第2學期【週二】招生社團",
       "courseCount": 7,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/12 09:00 至 12/16 12:00 公告及開放退選 12/18 07:00 至 12/19 23:00",
-      "registrationStart": "2026-12-12T09:00:00+08:00",
-      "registrationEnd": "2026-12-16T12:00:00+08:00",
-      "registrationState": "closed",
+      "selectionSummary": "依報名順序錄取",
+      "registrationSummary": "報名期間 12/20 09:00 至 12/22 12:00",
+      "registrationStart": "2026-12-20T09:00:00+08:00",
+      "registrationEnd": "2026-12-22T12:00:00+08:00",
+      "registrationState": "open",
       "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014670&actmang_no=00355&week_filter=all&filter_mycourse=false",
       "parsedCourseCount": 7,
       "externalCourseCount": 0,
@@ -6162,31 +6487,13 @@
       "activityId": "00354",
       "activityName": "115學年度第2學期【週三】招生社團",
       "courseCount": 8,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/12 09:00 至 12/16 12:00 公告及開放退選 12/18 07:00 至 12/19 23:00",
-      "registrationStart": "2026-12-12T09:00:00+08:00",
-      "registrationEnd": "2026-12-16T12:00:00+08:00",
-      "registrationState": "closed",
+      "selectionSummary": "依報名順序錄取",
+      "registrationSummary": "報名期間 12/20 09:00 至 12/22 12:00",
+      "registrationStart": "2026-12-20T09:00:00+08:00",
+      "registrationEnd": "2026-12-22T12:00:00+08:00",
+      "registrationState": "open",
       "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014670&actmang_no=00354&week_filter=all&filter_mycourse=false",
       "parsedCourseCount": 8,
-      "externalCourseCount": 0,
-      "allowExternalStudents": false,
-      "externalCourses": []
-    },
-    {
-      "schoolId": "014670",
-      "schoolName": "新北市新店區大豐國民小學",
-      "areaId": "26",
-      "activityId": "00352",
-      "activityName": "115學年度第2學期【週四】招生社團",
-      "courseCount": 6,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/12 09:00 至 12/16 12:00 公告及開放退選 12/18 07:00 至 12/19 23:00",
-      "registrationStart": "2026-12-12T09:00:00+08:00",
-      "registrationEnd": "2026-12-16T12:00:00+08:00",
-      "registrationState": "closed",
-      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014670&actmang_no=00352&week_filter=all&filter_mycourse=false",
-      "parsedCourseCount": 6,
       "externalCourseCount": 0,
       "allowExternalStudents": false,
       "externalCourses": []
@@ -6198,11 +6505,11 @@
       "activityId": "00356",
       "activityName": "115學年度第2學期【週一】招生社團",
       "courseCount": 8,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/12 09:00 至 12/16 12:00 公告及開放退選 12/18 07:00 至 12/19 23:00",
-      "registrationStart": "2026-12-12T09:00:00+08:00",
-      "registrationEnd": "2026-12-16T12:00:00+08:00",
-      "registrationState": "closed",
+      "selectionSummary": "依報名順序錄取",
+      "registrationSummary": "報名期間 12/20 09:00 至 12/22 12:00",
+      "registrationStart": "2026-12-20T09:00:00+08:00",
+      "registrationEnd": "2026-12-22T12:00:00+08:00",
+      "registrationState": "open",
       "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014670&actmang_no=00356&week_filter=all&filter_mycourse=false",
       "parsedCourseCount": 8,
       "externalCourseCount": 0,
@@ -6303,60 +6610,6 @@
       "registrationEnd": "2026-12-22T16:00:00+08:00",
       "registrationState": "open",
       "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014781&actmang_no=00129&week_filter=all&filter_mycourse=false",
-      "parsedCourseCount": 5,
-      "externalCourseCount": 0,
-      "allowExternalStudents": false,
-      "externalCourses": []
-    },
-    {
-      "schoolId": "014794",
-      "schoolName": "新北市新店區北新國民小學",
-      "areaId": "26",
-      "activityId": "00046",
-      "activityName": "115學年度寒假課後社團(1/25~1/29)",
-      "courseCount": 26,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/14 09:00 至 12/19 12:00 公告及開放退選 12/20 12:00 至 12/22 16:00",
-      "registrationStart": "2026-12-14T09:00:00+08:00",
-      "registrationEnd": "2026-12-19T12:00:00+08:00",
-      "registrationState": "open",
-      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014794&actmang_no=00046&week_filter=all&filter_mycourse=false",
-      "parsedCourseCount": 26,
-      "externalCourseCount": 0,
-      "allowExternalStudents": false,
-      "externalCourses": []
-    },
-    {
-      "schoolId": "014794",
-      "schoolName": "新北市新店區北新國民小學",
-      "areaId": "26",
-      "activityId": "00047",
-      "activityName": "115學年度下學期社團(上課日2/15~6/5)",
-      "courseCount": 78,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/14 09:00 至 12/19 12:00 公告及開放退選 12/20 12:00 至 12/22 16:00",
-      "registrationStart": "2026-12-14T09:00:00+08:00",
-      "registrationEnd": "2026-12-19T12:00:00+08:00",
-      "registrationState": "open",
-      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014794&actmang_no=00047&week_filter=all&filter_mycourse=false",
-      "parsedCourseCount": 78,
-      "externalCourseCount": 0,
-      "allowExternalStudents": false,
-      "externalCourses": []
-    },
-    {
-      "schoolId": "014794",
-      "schoolName": "新北市新店區北新國民小學",
-      "areaId": "26",
-      "activityId": "00048",
-      "activityName": "115學年度寒假體育班專訓",
-      "courseCount": 5,
-      "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/14 09:00 至 12/19 12:00 公告及開放退選 12/20 12:00 至 12/22 16:00",
-      "registrationStart": "2026-12-14T09:00:00+08:00",
-      "registrationEnd": "2026-12-19T12:00:00+08:00",
-      "registrationState": "open",
-      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014794&actmang_no=00048&week_filter=all&filter_mycourse=false",
       "parsedCourseCount": 5,
       "externalCourseCount": 0,
       "allowExternalStudents": false,
@@ -6741,19 +6994,19 @@
       "externalCourses": []
     },
     {
-      "schoolId": "014790",
-      "schoolName": "新北市新莊區新泰國民小學",
+      "schoolId": "014789",
+      "schoolName": "新北市新莊區裕民國民小學",
       "areaId": "27",
-      "activityId": "00068",
-      "activityName": "115學年度寒假家長會辦理學生社團",
-      "courseCount": 10,
+      "activityId": "00160",
+      "activityName": "116年度寒假育樂營",
+      "courseCount": 11,
       "selectionSummary": "依課程抽籤",
-      "registrationSummary": "報名期間 12/14 09:00 至 12/19 23:55 公告期間 12/28 09:00 至 11/24 15:00",
-      "registrationStart": "2026-12-14T09:00:00+08:00",
-      "registrationEnd": "2026-12-19T23:55:00+08:00",
-      "registrationState": "open",
-      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014790&actmang_no=00068&week_filter=all&filter_mycourse=false",
-      "parsedCourseCount": 10,
+      "registrationSummary": "報名期間 12/22 12:30 至 12/24 16:30 公告期間 12/28 12:30 至 01/29 15:00",
+      "registrationStart": "2026-12-22T12:30:00+08:00",
+      "registrationEnd": "2026-12-24T16:30:00+08:00",
+      "registrationState": "upcoming",
+      "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014789&actmang_no=00160&week_filter=all&filter_mycourse=false",
+      "parsedCourseCount": 11,
       "externalCourseCount": 0,
       "allowExternalStudents": false,
       "externalCourses": []
@@ -7377,5 +7630,5 @@
     "activities": [],
     "courseDetails": []
   },
-  "sourceDataUpdatedAt": "2026-12-19T03:15:29.482Z"
+  "sourceDataUpdatedAt": "2026-12-20T02:58:35.358Z"
 }
