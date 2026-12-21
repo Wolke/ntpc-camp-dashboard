@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-20T02:58:35.358Z",
+  "lastUpdated": "2026-12-21T03:18:56.649Z",
   "sourceStatus": [
     {
       "type": "ntpc_camp",
       "name": "新北市寒暑假育樂營",
       "status": "updated",
-      "lastUpdated": "2026-12-20T02:56:37.157Z",
+      "lastUpdated": "2026-12-21T03:15:32.747Z",
       "courseCount": 1
     },
     {
       "type": "ntpc_school_activity",
       "name": "新北市逐校公開活動",
       "status": "updated",
-      "lastUpdated": "2026-12-20T02:58:33.959Z",
-      "courseCount": 2020
+      "lastUpdated": "2026-12-21T03:18:55.573Z",
+      "courseCount": 2360
     },
     {
       "type": "taipei_holiday",
@@ -24,7 +24,7 @@
     }
   ],
   "description": "開放外校學生報名的課程",
-  "total": 621,
+  "total": 632,
   "courses": [
     {
       "source": {
@@ -1205,9 +1205,9 @@
         ]
       },
       "quota": {
-        "enrolled": 21,
+        "enrolled": 15,
         "planned": 25,
-        "actual": 4,
+        "actual": 10,
         "isLottery": false
       },
       "registration": {
@@ -1233,7 +1233,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,9,高一,外校學生- 限制本縣市學生",
-        "quota": "報名人數: 21 預計錄取: 25 實際錄取: 4",
+        "quota": "報名人數: 15 預計錄取: 25 實際錄取: 10",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 09:00 至 01/13 12:00"
       }
@@ -3266,7 +3266,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 20,
+        "enrolled": 21,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -3294,7 +3294,7 @@
         "schedule": "116/01/25 至 116/01/26\n週一 08:00~11:50\n週二 08:00~11:50",
         "fee": "免費",
         "eligibility": "6,7,8,外校學生",
-        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 21 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/10 09:00 至 01/20 16:00 公告期間 01/21 12:00 至 01/24 22:00"
       }
@@ -3356,20 +3356,20 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 0,
+        "enrolled": 4,
         "planned": 0,
         "actual": 0,
-        "isLottery": false
+        "isLottery": true
       },
       "registration": {
         "method": "網路線上報名",
-        "canRegister": false,
+        "canRegister": true,
         "canWithdraw": false,
-        "startTime": "2026-12-21T00:00:00+08:00",
+        "startTime": "2026-12-21T08:00:00+08:00",
         "endTime": "2026-12-23T13:00:00+08:00",
         "lotteryTime": null,
-        "isLottery": false,
-        "status": "尚未開放"
+        "isLottery": true,
+        "status": "可報名"
       },
       "urls": {
         "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014613&actmang_no=00057&week_filter=all&filter_mycourse=false",
@@ -3384,9 +3384,9 @@
         "schedule": "116/01/21 至 116/01/29\n週一 09:00~12:10\n週二 09:00~12:10\n週三 09:00~12:10\n週四 09:00~12:10\n週五 09:00~12:10",
         "fee": "$3500",
         "eligibility": "1,2,3,4,5,6,7,8,9,高一,高二,高三,外校學生,外校人士",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
-        "activityRegistration": "報名期間 12/21 00:00 至 12/23 13:00"
+        "quota": "報名人數: 4 預計錄取: 0 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/23 13:00 公告期間 12/23 09:00 至 01/29 15:00"
       }
     },
     {
@@ -5779,7 +5779,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 4,
+        "enrolled": 5,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -5807,7 +5807,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$1350",
         "eligibility": "1,2,3,4,5,6,本校教師,外校學生,外校人士",
-        "quota": "報名人數: 4 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 5 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -6027,7 +6027,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 2,
+        "enrolled": 4,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -6055,7 +6055,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$1400",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 2 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 4 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -6275,7 +6275,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 11,
+        "enrolled": 13,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -6303,7 +6303,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 08:00~10:00\n週二 08:00~10:00\n週三 08:00~10:00\n週四 08:00~10:00\n週五 08:00~10:00",
         "fee": "$900",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 11 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 13 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -6773,7 +6773,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 2,
+        "enrolled": 3,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -6801,7 +6801,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$1400",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 2 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 3 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -7105,7 +7105,7 @@
         "restrictions": []
       },
       "quota": {
-        "enrolled": 4,
+        "enrolled": 5,
         "planned": 0,
         "actual": 0,
         "isLottery": true
@@ -7133,7 +7133,7 @@
         "schedule": "116/01/25 至 116/01/29\n週一 10:00~12:00\n週二 10:00~12:00\n週三 10:00~12:00\n週四 10:00~12:00\n週五 10:00~12:00",
         "fee": "$1350",
         "eligibility": "1,2,3,4,5,6,外校學生",
-        "quota": "報名人數: 4 預計錄取: 0 實際錄取: 0",
+        "quota": "報名人數: 5 預計錄取: 0 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/14 12:00 至 12/28 18:00 公告及開放退選 01/05 18:00 至 01/15 16:00"
       }
@@ -9074,7 +9074,7 @@
         "endDate": "2027-01-27",
         "weekday": "週三",
         "startTime": "09:10",
-        "endTime": "14:55"
+        "endTime": "16:00"
       },
       "fee": {
         "amount": 0,
@@ -9124,7 +9124,7 @@
         "逐校公開頁"
       ],
       "_raw": {
-        "schedule": "116/01/27 至 116/01/27\n週三 09:10~14:55",
+        "schedule": "116/01/27 至 116/01/27\n週三 09:10~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生- 限制本縣市學生",
         "quota": "報名人數: 0 預計錄取: 15 實際錄取: 0",
@@ -9154,8 +9154,8 @@
         "startDate": "2027-01-27",
         "endDate": "2027-01-27",
         "weekday": "週三",
-        "startTime": "00:00",
-        "endTime": "00:00"
+        "startTime": "09:10",
+        "endTime": "16:00"
       },
       "fee": {
         "amount": 0,
@@ -9205,7 +9205,7 @@
         "逐校公開頁"
       ],
       "_raw": {
-        "schedule": "116/01/27 至 116/01/27\n週三 00:00~00:00",
+        "schedule": "116/01/27 至 116/01/27\n週三 09:10~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生- 限制本縣市學生",
         "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
@@ -9397,8 +9397,8 @@
         "startDate": "2027-01-21",
         "endDate": "2027-01-21",
         "weekday": "週四",
-        "startTime": "00:00",
-        "endTime": "00:00"
+        "startTime": "09:10",
+        "endTime": "16:00"
       },
       "fee": {
         "amount": 0,
@@ -9448,7 +9448,7 @@
         "逐校公開頁"
       ],
       "_raw": {
-        "schedule": "116/01/21 至 116/01/21\n週四 00:00~00:00",
+        "schedule": "116/01/21 至 116/01/21\n週四 09:10~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生- 限制本縣市學生",
         "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
@@ -11912,7 +11912,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 18,
         "actual": 0,
         "isLottery": true
       },
@@ -11939,8 +11939,8 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:45~11:35",
         "fee": "免費",
         "eligibility": "5,6,外校學生- 限制本縣市學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 18 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 12/30 12:00 至 01/06 10:00"
       }
     },
@@ -11990,7 +11990,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 18,
         "actual": 0,
         "isLottery": true
       },
@@ -12017,8 +12017,8 @@
         "schedule": "116/01/22 至 116/01/22\n週五 13:00~16:00",
         "fee": "免費",
         "eligibility": "5,6,外校學生- 限制本縣市學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 18 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 12/30 12:00 至 01/06 10:00"
       }
     },
@@ -12068,7 +12068,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 18,
         "actual": 0,
         "isLottery": true
       },
@@ -12095,8 +12095,8 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:45~11:35",
         "fee": "免費",
         "eligibility": "5,6,外校學生- 限制本縣市學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 18 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 12/30 12:00 至 01/06 10:00"
       }
     },
@@ -12146,7 +12146,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 18,
         "actual": 0,
         "isLottery": true
       },
@@ -12173,8 +12173,8 @@
         "schedule": "116/01/22 至 116/01/22\n週五 13:00~16:00",
         "fee": "免費",
         "eligibility": "5,6,外校學生- 限制本縣市學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 18 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 12/30 12:00 至 01/06 10:00"
       }
     },
@@ -13621,6 +13621,168 @@
         "quota": "報名人數: 0 預計錄取: 30 實際錄取: 0",
         "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 18:00 公告及開放退選 01/04 17:00 至 01/20 17:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014728&actmang_no=00005&week_filter=all&filter_mycourse=false",
+        "schoolId": "014728",
+        "actId": "00005",
+        "courseId": "001",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三芝區興華國民小學 - 寒假雙語科技體驗班",
+      "schoolName": "新北市三芝區興華國民小學",
+      "campName": "寒假雙語科技體驗班",
+      "originalSchool": "新北市三芝區興華國民小學 - 寒假雙語科技體驗班",
+      "address": "興華國小",
+      "category": "高年級班",
+      "courseName": "寒假雙語科技體驗班",
+      "teacher": "逄茹華",
+      "schedule": {
+        "startDate": "2027-01-25",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:45",
+        "endTime": "15:50"
+      },
+      "fee": {
+        "amount": 0,
+        "isFree": true,
+        "description": "免費"
+      },
+      "eligibility": {
+        "grades": [
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制報名學校 (清單)"
+        ]
+      },
+      "quota": {
+        "enrolled": 20,
+        "planned": 20,
+        "actual": 0,
+        "isLottery": false
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-16T09:00:00+08:00",
+        "endTime": "2027-01-22T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": false,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014728&actmang_no=00005&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014728&actmang_no=00005&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014728/uploadfile/act_register/public/file/00005-001-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/25 至 116/01/29\n週一 08:45~15:50\n週二 08:45~15:50\n週三 08:45~15:50\n週四 08:45~15:50\n週五 08:45~15:50",
+        "fee": "免費",
+        "eligibility": "4,5,6,外校學生- 限制報名學校 (清單)",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/16 09:00 至 01/22 12:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014728&actmang_no=00005&week_filter=all&filter_mycourse=false",
+        "schoolId": "014728",
+        "actId": "00005",
+        "courseId": "002",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市三芝區興華國民小學 - 寒假雙語科技體驗班",
+      "schoolName": "新北市三芝區興華國民小學",
+      "campName": "寒假雙語科技體驗班",
+      "originalSchool": "新北市三芝區興華國民小學 - 寒假雙語科技體驗班",
+      "address": "興華國小",
+      "category": "低年級班",
+      "courseName": "寒假雙語科技體驗班",
+      "teacher": "逄茹華",
+      "schedule": {
+        "startDate": "2027-01-25",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:45",
+        "endTime": "15:50"
+      },
+      "fee": {
+        "amount": 0,
+        "isFree": true,
+        "description": "免費"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制報名學校 (清單)"
+        ]
+      },
+      "quota": {
+        "enrolled": 20,
+        "planned": 20,
+        "actual": 0,
+        "isLottery": false
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-16T09:00:00+08:00",
+        "endTime": "2027-01-22T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": false,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014728&actmang_no=00005&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014728&actmang_no=00005&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014728/uploadfile/act_register/public/file/00005-002-clsfile.PDF"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/25 至 116/01/29\n週一 08:45~15:50\n週二 08:45~15:50\n週三 08:45~15:50\n週四 08:45~15:50\n週五 08:45~15:50",
+        "fee": "免費",
+        "eligibility": "1,2,3,外校學生- 限制報名學校 (清單)",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/16 09:00 至 01/22 12:00"
       }
     },
     {
@@ -35612,9 +35774,9 @@
       "courseName": "116年度國中適性教育職業試探寒假育樂營",
       "teacher": "陳李瑋",
       "schedule": {
-        "startDate": "2027-01-21",
-        "endDate": "2027-01-21",
-        "weekday": "週四",
+        "startDate": "2027-01-22",
+        "endDate": "2027-01-22",
+        "weekday": "週五",
         "startTime": "09:00",
         "endTime": "16:20"
       },
@@ -35665,7 +35827,7 @@
         "逐校公開頁"
       ],
       "_raw": {
-        "schedule": "116/01/21 至 116/01/21\n週四 09:00~16:20",
+        "schedule": "116/01/22 至 116/01/22\n週五 09:00~16:20",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生- 限制本縣市學生",
         "quota": "報名人數: 0 預計錄取: 16 實際錄取: 0",
@@ -35772,9 +35934,9 @@
       "courseName": "116年度國中適性教育職業試探寒假育樂營",
       "teacher": "闕凡 教師：林長義",
       "schedule": {
-        "startDate": "2027-01-21",
-        "endDate": "2027-01-21",
-        "weekday": "週四",
+        "startDate": "2027-01-25",
+        "endDate": "2027-01-25",
+        "weekday": "週一",
         "startTime": "08:10",
         "endTime": "16:10"
       },
@@ -35825,7 +35987,7 @@
         "逐校公開頁"
       ],
       "_raw": {
-        "schedule": "116/01/21 至 116/01/21\n週四 08:10~16:10",
+        "schedule": "116/01/25 至 116/01/25\n週一 08:10~16:10",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生- 限制本縣市學生",
         "quota": "報名人數: 0 預計錄取: 25 實際錄取: 0",
@@ -37740,6 +37902,91 @@
         "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
         "schoolId": "014796",
         "actId": "00057",
+        "courseId": "006",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市中和區光復國民小學 - 115學年度寒假育樂營",
+      "schoolName": "新北市中和區光復國民小學",
+      "campName": "115學年度寒假育樂營",
+      "originalSchool": "新北市中和區光復國民小學 - 115學年度寒假育樂營",
+      "address": "光復國小",
+      "category": "花栗鼠手作烘焙社(上午班)",
+      "courseName": "115學年度寒假育樂營",
+      "teacher": "范容綺",
+      "schedule": {
+        "startDate": "2027-01-25",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "09:00",
+        "endTime": "12:00"
+      },
+      "fee": {
+        "amount": 2500,
+        "isFree": false,
+        "description": "2500元"
+      },
+      "eligibility": {
+        "grades": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T12:00:00+08:00",
+        "endTime": "2026-12-24T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014796/uploadfile/act_register/public/file/00057-006-clsfile.DOCX"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
+        "fee": "無",
+        "eligibility": "2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 12:00 至 12/24 12:00 公告期間 12/29 09:00 至 01/29 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "schoolId": "014796",
+        "actId": "00057",
         "courseId": "007",
         "visibility": "school_page_only"
       },
@@ -37815,6 +38062,172 @@
         "schedule": "116/01/25 至 116/01/29\n週一 13:00~16:00\n週二 13:00~16:00\n週三 13:00~16:00\n週四 13:00~16:00\n週五 13:00~16:00",
         "fee": "無",
         "eligibility": "1,2,3,4,5,6,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 12:00 至 12/24 12:00 公告期間 12/29 09:00 至 01/29 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "schoolId": "014796",
+        "actId": "00057",
+        "courseId": "008",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市中和區光復國民小學 - 115學年度寒假育樂營",
+      "schoolName": "新北市中和區光復國民小學",
+      "campName": "115學年度寒假育樂營",
+      "originalSchool": "新北市中和區光復國民小學 - 115學年度寒假育樂營",
+      "address": "光復國小",
+      "category": "蟲蟲大對決",
+      "courseName": "115學年度寒假育樂營",
+      "teacher": "張綺文老師或倍思師資群",
+      "schedule": {
+        "startDate": "2027-01-25",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "13:00",
+        "endTime": "16:00"
+      },
+      "fee": {
+        "amount": 3350,
+        "isFree": false,
+        "description": "3350元"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T12:00:00+08:00",
+        "endTime": "2026-12-24T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014796/uploadfile/act_register/public/file/00057-008-clsfile.DOCX"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/25 至 116/01/29\n週一 13:00~16:00\n週二 13:00~16:00\n週三 13:00~16:00\n週四 13:00~16:00\n週五 13:00~16:00",
+        "fee": "無",
+        "eligibility": "1,2,3,4,外校學生- 限制本縣市學生",
+        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
+        "status": "",
+        "activityRegistration": "報名期間 12/21 12:00 至 12/24 12:00 公告期間 12/29 09:00 至 01/29 16:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "schoolId": "014796",
+        "actId": "00057",
+        "courseId": "009",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市中和區光復國民小學 - 115學年度寒假育樂營",
+      "schoolName": "新北市中和區光復國民小學",
+      "campName": "115學年度寒假育樂營",
+      "originalSchool": "新北市中和區光復國民小學 - 115學年度寒假育樂營",
+      "address": "光復國小",
+      "category": "大大生活科學社",
+      "courseName": "115學年度寒假育樂營",
+      "teacher": "林依穎(大大科學小麥克講師)",
+      "schedule": {
+        "startDate": "2027-01-25",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "13:00",
+        "endTime": "16:00"
+      },
+      "fee": {
+        "amount": 3500,
+        "isFree": false,
+        "description": "3500元"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": [
+          "限制本縣市學生"
+        ]
+      },
+      "quota": {
+        "enrolled": 0,
+        "planned": 0,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": false,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T12:00:00+08:00",
+        "endTime": "2026-12-24T12:00:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "尚未開放"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014796&actmang_no=00057&week_filter=all&filter_mycourse=false",
+        "prospectus": "https://camp.ntpc.edu.tw/central/014796/uploadfile/act_register/public/file/00057-009-clsfile.DOCX"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/25 至 116/01/29\n週一 13:00~16:00\n週二 13:00~16:00\n週三 13:00~16:00\n週四 13:00~16:00\n週五 13:00~16:00",
+        "fee": "無",
+        "eligibility": "1,2,3,4,外校學生- 限制本縣市學生",
         "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
         "status": "",
         "activityRegistration": "報名期間 12/21 12:00 至 12/24 12:00 公告期間 12/29 09:00 至 01/29 16:00"
@@ -38599,7 +39012,7 @@
         ]
       },
       "quota": {
-        "enrolled": 45,
+        "enrolled": 46,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -38627,7 +39040,7 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 45 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 46 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -38677,7 +39090,7 @@
         ]
       },
       "quota": {
-        "enrolled": 58,
+        "enrolled": 63,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -38705,7 +39118,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:30\n週二 08:30~16:30\n週三 09:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 58 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 63 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -38755,7 +39168,7 @@
         ]
       },
       "quota": {
-        "enrolled": 50,
+        "enrolled": 57,
         "planned": 33,
         "actual": 0,
         "isLottery": true
@@ -38783,7 +39196,7 @@
         "schedule": "116/01/25 至 116/01/27\n週一 08:30~16:00\n週二 08:30~16:00\n週三 08:30~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 50 預計錄取: 33 實際錄取: 0",
+        "quota": "報名人數: 57 預計錄取: 33 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -38833,7 +39246,7 @@
         ]
       },
       "quota": {
-        "enrolled": 24,
+        "enrolled": 25,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -38861,7 +39274,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 09:00~12:00\n週二 08:30~16:30\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 24 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 25 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -38990,7 +39403,7 @@
         ]
       },
       "quota": {
-        "enrolled": 9,
+        "enrolled": 10,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -39019,7 +39432,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 09:00~12:00\n週二 08:30~16:30\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 9 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 10 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -39148,7 +39561,7 @@
         ]
       },
       "quota": {
-        "enrolled": 52,
+        "enrolled": 54,
         "planned": 25,
         "actual": 0,
         "isLottery": true
@@ -39177,7 +39590,7 @@
         "schedule": "116/01/22 至 116/01/29\n週一 08:30~16:30\n週二 08:30~16:30\n週三 09:00~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 52 預計錄取: 25 實際錄取: 0",
+        "quota": "報名人數: 54 預計錄取: 25 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/16 09:00 至 01/03 23:55 公告及開放退選 01/04 14:00 至 01/10 23:55"
       }
@@ -41976,7 +42389,7 @@
         ]
       },
       "quota": {
-        "enrolled": 13,
+        "enrolled": 17,
         "planned": 20,
         "actual": 0,
         "isLottery": true
@@ -42005,7 +42418,7 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 13 預計錄取: 20 實際錄取: 0",
+        "quota": "報名人數: 17 預計錄取: 20 實際錄取: 0",
         "status": "報名中",
         "activityRegistration": "報名期間 12/17 09:00 至 12/31 12:00 公告期間 01/05 09:00 至 01/22 15:00"
       }
@@ -42632,6 +43045,476 @@
         "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
         "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 12/30 12:00 至 01/04 10:00"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "schoolId": "014602",
+        "actId": "00093",
+        "courseId": "001",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "schoolName": "新北市板橋區國光國民小學",
+      "campName": "115學年度第二學期網球武術-第一次報名",
+      "originalSchool": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "address": "國光國小",
+      "category": "(週一)幼兒武術班",
+      "courseName": "115學年度第二學期網球武術-第一次報名",
+      "teacher": "教練：黃沛蕎",
+      "schedule": {
+        "startDate": "2027-02-22",
+        "endDate": "2027-06-21",
+        "weekday": "週一",
+        "startTime": "16:10",
+        "endTime": "17:40"
+      },
+      "fee": {
+        "amount": 1800,
+        "isFree": false,
+        "description": "$1800"
+      },
+      "eligibility": {
+        "grades": [],
+        "gradeNames": [],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 3,
+        "planned": 12,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T08:00:00+08:00",
+        "endTime": "2026-12-27T23:55:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/02/22 至 116/06/21\n週一 16:10~17:40",
+        "fee": "$1800",
+        "eligibility": "中班,大班,本校一年級新生,外校學生",
+        "quota": "報名人數: 3 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/27 23:55 公告期間 12/30 12:00 至 02/28 23:55"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "schoolId": "014602",
+        "actId": "00093",
+        "courseId": "002",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "schoolName": "新北市板橋區國光國民小學",
+      "campName": "115學年度第二學期網球武術-第一次報名",
+      "originalSchool": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "address": "國光國小",
+      "category": "(週一)武術推廣班",
+      "courseName": "115學年度第二學期網球武術-第一次報名",
+      "teacher": "教練：許濠鈞",
+      "schedule": {
+        "startDate": "2027-02-22",
+        "endDate": "2027-06-21",
+        "weekday": "週一",
+        "startTime": "16:10",
+        "endTime": "17:40"
+      },
+      "fee": {
+        "amount": 1800,
+        "isFree": false,
+        "description": "$1800"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 1,
+        "planned": 12,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T08:00:00+08:00",
+        "endTime": "2026-12-27T23:55:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/02/22 至 116/06/21\n週一 16:10~17:40",
+        "fee": "$1800",
+        "eligibility": "1,2,3,4,外校學生",
+        "quota": "報名人數: 1 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/27 23:55 公告期間 12/30 12:00 至 02/28 23:55"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "schoolId": "014602",
+        "actId": "00093",
+        "courseId": "003",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "schoolName": "新北市板橋區國光國民小學",
+      "campName": "115學年度第二學期網球武術-第一次報名",
+      "originalSchool": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "address": "國光國小",
+      "category": "(週二)武術培訓A班",
+      "courseName": "115學年度第二學期網球武術-第一次報名",
+      "teacher": "教練：林靖淳",
+      "schedule": {
+        "startDate": "2027-02-23",
+        "endDate": "2027-06-22",
+        "weekday": "週二",
+        "startTime": "16:10",
+        "endTime": "17:40"
+      },
+      "fee": {
+        "amount": 1900,
+        "isFree": false,
+        "description": "$1900"
+      },
+      "eligibility": {
+        "grades": [
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 7,
+        "planned": 12,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T08:00:00+08:00",
+        "endTime": "2026-12-27T23:55:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/02/23 至 116/06/22\n週二 16:10~17:40",
+        "fee": "$1900",
+        "eligibility": "2,3,4,外校學生",
+        "quota": "報名人數: 7 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/27 23:55 公告期間 12/30 12:00 至 02/28 23:55"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "schoolId": "014602",
+        "actId": "00093",
+        "courseId": "004",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "schoolName": "新北市板橋區國光國民小學",
+      "campName": "115學年度第二學期網球武術-第一次報名",
+      "originalSchool": "新北市板橋區國光國民小學 - 115學年度第二學期網球武術-第一次報名",
+      "address": "國光國小",
+      "category": "(週四)武術培訓B班",
+      "courseName": "115學年度第二學期網球武術-第一次報名",
+      "teacher": "教練：林靖淳",
+      "schedule": {
+        "startDate": "2027-02-25",
+        "endDate": "2027-06-24",
+        "weekday": "週四",
+        "startTime": "16:10",
+        "endTime": "17:40"
+      },
+      "fee": {
+        "amount": 2000,
+        "isFree": false,
+        "description": "$2000"
+      },
+      "eligibility": {
+        "grades": [
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 7,
+        "planned": 12,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T08:00:00+08:00",
+        "endTime": "2026-12-27T23:55:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00093&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/02/25 至 116/06/24\n週四 16:10~17:40",
+        "fee": "$2000",
+        "eligibility": "2,3,4,外校學生",
+        "quota": "報名人數: 7 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/27 23:55 公告期間 12/30 12:00 至 02/28 23:55"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00092&week_filter=all&filter_mycourse=false",
+        "schoolId": "014602",
+        "actId": "00092",
+        "courseId": "002",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區國光國民小學 - 115年寒假育樂營-網球武術",
+      "schoolName": "新北市板橋區國光國民小學",
+      "campName": "115年寒假育樂營-網球武術",
+      "originalSchool": "新北市板橋區國光國民小學 - 115年寒假育樂營-網球武術",
+      "address": "國光國小",
+      "category": "(寒假)武術推廣班",
+      "courseName": "115年寒假育樂營-網球武術",
+      "teacher": "教練：許濠鈞",
+      "schedule": {
+        "startDate": "2027-01-21",
+        "endDate": "2027-02-03",
+        "weekday": "週一",
+        "startTime": "13:30",
+        "endTime": "15:00"
+      },
+      "fee": {
+        "amount": 1100,
+        "isFree": false,
+        "description": "$1100"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 2,
+        "planned": 12,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T08:00:00+08:00",
+        "endTime": "2026-12-27T23:55:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00092&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00092&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/21 至 116/02/03\n週一 13:30~15:00\n週二 13:30~15:00\n週三 13:30~15:00\n週四 13:30~15:00\n週五 13:30~15:00",
+        "fee": "$1100",
+        "eligibility": "1,2,3,4,外校學生",
+        "quota": "報名人數: 2 預計錄取: 12 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/27 23:55 公告期間 12/30 12:00 至 01/30 23:55"
+      }
+    },
+    {
+      "source": {
+        "type": "ntpc_school_activity",
+        "name": "新北市校園活動報名（逐校公開頁）",
+        "url": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00092&week_filter=all&filter_mycourse=false",
+        "schoolId": "014602",
+        "actId": "00092",
+        "courseId": "004",
+        "visibility": "school_page_only"
+      },
+      "school": "新北市板橋區國光國民小學 - 115年寒假育樂營-網球武術",
+      "schoolName": "新北市板橋區國光國民小學",
+      "campName": "115年寒假育樂營-網球武術",
+      "originalSchool": "新北市板橋區國光國民小學 - 115年寒假育樂營-網球武術",
+      "address": "國光國小",
+      "category": "(寒假)網球培訓班(請留意課程說明的授課時間)",
+      "courseName": "115年寒假育樂營-網球武術",
+      "teacher": "教練：林素幸、林素茉",
+      "schedule": {
+        "startDate": "2027-01-18",
+        "endDate": "2027-01-29",
+        "weekday": "週一",
+        "startTime": "08:00",
+        "endTime": "11:10"
+      },
+      "fee": {
+        "amount": 7285,
+        "isFree": false,
+        "description": "$7285"
+      },
+      "eligibility": {
+        "grades": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "gradeNames": [
+          "一年級",
+          "二年級",
+          "三年級",
+          "四年級",
+          "五年級",
+          "六年級"
+        ],
+        "allowExternalStudents": true,
+        "restrictions": []
+      },
+      "quota": {
+        "enrolled": 1,
+        "planned": 24,
+        "actual": 0,
+        "isLottery": true
+      },
+      "registration": {
+        "method": "網路線上報名",
+        "canRegister": true,
+        "canWithdraw": false,
+        "startTime": "2026-12-21T08:00:00+08:00",
+        "endTime": "2026-12-27T23:55:00+08:00",
+        "lotteryTime": null,
+        "isLottery": true,
+        "status": "可報名"
+      },
+      "urls": {
+        "detail": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00092&week_filter=all&filter_mycourse=false",
+        "registration": "https://camp.ntpc.edu.tw/jsp/act_register/ACTOutIndexAction.do?method=ACTOutIndex_ClsList&schno=014602&actmang_no=00092&week_filter=all&filter_mycourse=false"
+      },
+      "tags": [
+        "開放外校",
+        "未被 Camp 全站索引",
+        "逐校公開頁"
+      ],
+      "_raw": {
+        "schedule": "116/01/18 至 116/01/29\n週一 08:00~11:10\n週二 08:00~11:10\n週三 08:00~11:10\n週四 08:00~11:10\n週五 08:00~11:10",
+        "fee": "$7285",
+        "eligibility": "大班,本校一年級新生,1,2,3,4,5,6,外校學生",
+        "quota": "報名人數: 1 預計錄取: 24 實際錄取: 0",
+        "status": "報名中",
+        "activityRegistration": "報名期間 12/21 08:00 至 12/27 23:55 公告期間 12/30 12:00 至 01/30 23:55"
       }
     },
     {
@@ -44039,7 +44922,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 20,
         "actual": 0,
         "isLottery": true
       },
@@ -44066,8 +44949,8 @@
         "schedule": "116/01/28 至 116/01/28\n週四 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 01/04 12:00 至 01/04 10:00"
       }
     },
@@ -44088,7 +44971,7 @@
       "address": "新北市私立能仁家商",
       "category": "創意 STEAM 設計營：智慧風扇與文創設計",
       "courseName": "116年度國中適性教育職業試探寒假育樂營",
-      "teacher": "許菀真",
+      "teacher": "曾億倫",
       "schedule": {
         "startDate": "2027-01-23",
         "endDate": "2027-01-23",
@@ -44117,7 +45000,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 20,
         "actual": 0,
         "isLottery": true
       },
@@ -44144,8 +45027,8 @@
         "schedule": "116/01/23 至 116/01/23\n週六 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 01/04 12:00 至 01/04 10:00"
       }
     },
@@ -44195,7 +45078,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 20,
         "actual": 0,
         "isLottery": true
       },
@@ -44222,8 +45105,8 @@
         "schedule": "116/01/27 至 116/01/27\n週三 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 01/04 12:00 至 01/04 10:00"
       }
     },
@@ -44273,7 +45156,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 20,
         "actual": 0,
         "isLottery": true
       },
@@ -44300,8 +45183,8 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 01/04 12:00 至 01/04 10:00"
       }
     },
@@ -44351,7 +45234,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 20,
         "actual": 0,
         "isLottery": true
       },
@@ -44378,8 +45261,8 @@
         "schedule": "116/01/22 至 116/01/22\n週五 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 01/04 12:00 至 01/04 10:00"
       }
     },
@@ -44429,7 +45312,7 @@
       },
       "quota": {
         "enrolled": 0,
-        "planned": 0,
+        "planned": 20,
         "actual": 0,
         "isLottery": true
       },
@@ -44456,8 +45339,8 @@
         "schedule": "116/01/21 至 116/01/21\n週四 08:20~16:00",
         "fee": "免費",
         "eligibility": "7,8,9,外校學生",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "",
+        "quota": "報名人數: 0 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/28 17:00 公告及開放退選 01/04 12:00 至 01/04 10:00"
       }
     },
@@ -47117,8 +48000,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 20,
+        "planned": 20,
         "actual": 0,
         "isLottery": false
       },
@@ -47145,8 +48028,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1000",
         "eligibility": "1,2,3,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47197,8 +48080,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 12,
+        "planned": 12,
         "actual": 0,
         "isLottery": false
       },
@@ -47225,8 +48108,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1500",
         "eligibility": "4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47283,8 +48166,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 12,
+        "planned": 12,
         "actual": 0,
         "isLottery": false
       },
@@ -47311,8 +48194,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1200",
         "eligibility": "1,2,3,4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47369,8 +48252,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 20,
+        "planned": 20,
         "actual": 0,
         "isLottery": false
       },
@@ -47397,8 +48280,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1080",
         "eligibility": "1,2,3,4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47453,8 +48336,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 20,
+        "planned": 20,
         "actual": 0,
         "isLottery": false
       },
@@ -47481,8 +48364,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1080",
         "eligibility": "2,3,4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47533,8 +48416,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 12,
+        "planned": 12,
         "actual": 0,
         "isLottery": false
       },
@@ -47561,8 +48444,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1200",
         "eligibility": "4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 12 預計錄取: 12 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47619,8 +48502,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 20,
+        "planned": 20,
         "actual": 0,
         "isLottery": false
       },
@@ -47647,8 +48530,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1080",
         "eligibility": "1,2,3,4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 20 預計錄取: 20 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47705,8 +48588,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 25,
+        "planned": 25,
         "actual": 0,
         "isLottery": false
       },
@@ -47733,8 +48616,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1500",
         "eligibility": "1,2,3,4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 25 預計錄取: 25 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
@@ -47791,8 +48674,8 @@
         ]
       },
       "quota": {
-        "enrolled": 0,
-        "planned": 0,
+        "enrolled": 16,
+        "planned": 16,
         "actual": 0,
         "isLottery": false
       },
@@ -47819,8 +48702,8 @@
         "schedule": "116/01/25 至 116/01/29\n週一 09:00~12:00\n週二 09:00~12:00\n週三 09:00~12:00\n週四 09:00~12:00\n週五 09:00~12:00",
         "fee": "$1000",
         "eligibility": "1,2,3,4,5,6,外校學生- 限制報名學校 (清單)",
-        "quota": "報名人數: 0 預計錄取: 0 實際錄取: 0",
-        "status": "已額滿",
+        "quota": "報名人數: 16 預計錄取: 16 實際錄取: 0",
+        "status": "我要報名",
         "activityRegistration": "報名期間 12/21 12:00 至 12/25 12:00"
       }
     },
